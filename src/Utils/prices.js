@@ -54,7 +54,7 @@ export const PRICES = {
     septiembre: { refrigerio: 15750, movilidad: 15000 },
     octubre: { refrigerio: 19500, movilidad: 19000 },
     noviembre: { refrigerio: 19500, movilidad: 19000 },
-    diciembre: { refrigerio: 0, movilidad: 0 },
+    diciembre: { refrigerio: 19500, movilidad: 19000 },
   },
 };
 
@@ -117,7 +117,7 @@ export const INFLATION_FACTOR = {
     septiembre: 3.47306, // 1.7% inflacion agosto 2026
     octubre: 3.53904, // 1.9% inflacion septiembre 2026
     noviembre: 3.61335, // 2.1% inflacion octubre 2026  ,
-    diciembre: 3.53904,
+    diciembre: 3.66755, // 1.5% inflacion noviembre 2026,
   },
 };
 export const PRICES_ADJUSTED_IPC = {
